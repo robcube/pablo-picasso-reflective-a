@@ -1,0 +1,270 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/i55dun",
+    "id": "i55dun",
+    "slide": 8,
+    "layoutId": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Avenir Next",
+      "Georgia"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#202020",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/w3m94fu1",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        610
+      ],
+      "alt": "Appendix: Family of Saltimbanques",
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "583922c0-447f-4df9-954b-c6d4c7dcfc38",
+        "contentType": "image/jpeg",
+        "byteLength": 16341739
+      }
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "3",
+      "bbox": [
+        0,
+        610,
+        1280,
+        110
+      ],
+      "geometry": "rect",
+      "fillColor": "#0F0F10",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "4",
+      "bbox": [
+        56,
+        630,
+        720,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Appendix: Family of Saltimbanques",
+      "textPreview": "Appendix: Family of Saltimbanques",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Appendix: Family of Saltimbanques"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Appendix: Family of Saltimbanques",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Appendix: Family of Saltimbanques",
+              "fontSize": 24,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "5",
+      "bbox": [
+        56,
+        662,
+        900,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Rose Period, 1905. Warmer color, quieter emotion, and a theatrical group scene.",
+      "textPreview": "Rose Period, 1905. Warmer color, quieter emotion, and a theatrical group scene.",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Rose Period, 1905. Warmer color, quieter emotion, and a theatrical group scene."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Rose Period, 1905. Warmer color, quieter emotion, and a theatrical group scene.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Rose Period, 1905. Warmer color, quieter emotion, and a theatrical group scene.",
+              "fontSize": 13,
+              "typeface": "Avenir Next",
+              "color": "#D9D9D9"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "6",
+      "bbox": [
+        64,
+        684,
+        780,
+        20
+      ],
+      "geometry": "rect",
+      "text": "08  Appendix gallery image: Family of Saltimbanques",
+      "textPreview": "08  Appendix gallery image: Family of Saltimbanques",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "08  Appendix gallery image: Family of Saltimbanques"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "08  Appendix gallery image: Family of Saltimbanques",
+          "runs": [
+            {
+              "index": 1,
+              "text": "08  Appendix gallery image: Family of Saltimbanques",
+              "fontSize": 10,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

@@ -1,0 +1,8 @@
+task mode: create
+primary deck-profile: consumer-retail
+secondary profile gates: none
+required proof objects: image-led hero slide, audience-friendly timeline, concept explainer, famous works slide, memorable closing slide
+source/asset requirements: use conversational copy, original editable slide visuals, no unofficial reproduction of Picasso paintings as embedded art assets
+brand authenticity constraints for logos, icons, mascots, screenshots, and other identity assets: no logos or identity assets required
+profile-specific QA gates: strong thumbnail rhythm, low-copy slides, visually distinct layouts, text-safe spacing for projector viewing
+known missing inputs: user has not requested a specific runtime length or school-branded template

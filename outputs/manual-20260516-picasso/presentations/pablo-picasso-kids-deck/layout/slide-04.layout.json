@@ -1,0 +1,759 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/a07p68",
+    "id": "a07p68",
+    "slide": 4,
+    "layoutId": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Avenir Next",
+      "Georgia"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFF9F0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5kb6xkf6",
+      "id": "2",
+      "bbox": [
+        64,
+        44,
+        840,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Two works that made people stop and stare",
+      "textPreview": "Two works that made people stop and stare",
+      "resolvedFontSize": 40,
+      "resolvedTextStyle": {
+        "fontSize": 40,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Two works that made people stop and"
+          },
+          {
+            "index": 2,
+            "text": "stare"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Two works that made people stop and stare",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Two works that made people stop and stare",
+              "fontSize": 40,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/czed8v6p",
+      "id": "3",
+      "bbox": [
+        64,
+        112,
+        680,
+        34
+      ],
+      "geometry": "rect",
+      "text": "One shocked art history. One shouted against war.",
+      "textPreview": "One shocked art history. One shouted against war.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "One shocked art history. One shouted against war."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "One shocked art history. One shouted against war.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "One shocked art history. One shouted against war.",
+              "fontSize": 22,
+              "typeface": "Avenir Next",
+              "color": "#5E6572"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "4",
+      "bbox": [
+        72,
+        168,
+        528,
+        430
+      ],
+      "geometry": "rect",
+      "fillColor": "#F6EDDC",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u54zidon",
+      "id": "5",
+      "bbox": [
+        680,
+        168,
+        528,
+        430
+      ],
+      "geometry": "rect",
+      "fillColor": "#E9ECEF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5sneloj2",
+      "id": "6",
+      "bbox": [
+        112,
+        248,
+        110,
+        220
+      ],
+      "geometry": "rect",
+      "fillColor": "#F4C7B8",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cbulwval",
+      "id": "7",
+      "bbox": [
+        210,
+        214,
+        92,
+        254
+      ],
+      "geometry": "rect",
+      "fillColor": "#E9B44C",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "8",
+      "bbox": [
+        286,
+        238,
+        98,
+        212
+      ],
+      "geometry": "rect",
+      "fillColor": "#DCEBEE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "9",
+      "bbox": [
+        374,
+        220,
+        112,
+        228
+      ],
+      "geometry": "rect",
+      "fillColor": "#E76F51",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oza1gvy9",
+      "id": "10",
+      "bbox": [
+        116,
+        510,
+        360,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "11",
+      "bbox": [
+        104,
+        186,
+        382,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Les Demoiselles d'Avignon",
+      "textPreview": "Les Demoiselles d'Avignon",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "fontSize": 26,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Les Demoiselles d'Avignon"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Les Demoiselles d'Avignon",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Les Demoiselles d'Avignon",
+              "fontSize": 26,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6xkf6dcb",
+      "id": "12",
+      "bbox": [
+        506,
+        190,
+        58,
+        22
+      ],
+      "geometry": "rect",
+      "text": "1907",
+      "textPreview": "1907",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1907"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1907",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1907",
+              "fontSize": 15,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zed8v6ps",
+      "id": "13",
+      "bbox": [
+        104,
+        490,
+        448,
+        86
+      ],
+      "geometry": "rect",
+      "text": "This painting is often seen as a turning point because it smashed the old expectation that art had to look smooth and realistic.",
+      "textPreview": "This painting is often seen as a turning point because it smashed the old expectation that art had to look smooth and realistic.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "This painting is often seen as a turning point"
+          },
+          {
+            "index": 2,
+            "text": "because it smashed the old expectation that art had"
+          },
+          {
+            "index": 3,
+            "text": "to look smooth and realistic."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "This painting is often seen as a turning point because it smashed the old expectation that art had to look smooth and realistic.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "This painting is often seen as a turning point because it smashed the old expectation that art had to look smooth and realistic.",
+              "fontSize": 19,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/obm58z25",
+      "id": "14",
+      "bbox": [
+        728,
+        228,
+        146,
+        190
+      ],
+      "geometry": "rect",
+      "fillColor": "#656D78",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hwfyxobm",
+      "id": "15",
+      "bbox": [
+        870,
+        248,
+        124,
+        158
+      ],
+      "geometry": "rect",
+      "fillColor": "#23272E",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/65wjudg7",
+      "id": "16",
+      "bbox": [
+        1000,
+        220,
+        136,
+        210
+      ],
+      "geometry": "rect",
+      "fillColor": "#A3AAB5",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zqtcj6to",
+      "id": "17",
+      "bbox": [
+        760,
+        438,
+        344,
+        10
+      ],
+      "geometry": "rect",
+      "fillColor": "#23272E",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "18",
+      "bbox": [
+        836,
+        454,
+        186,
+        12
+      ],
+      "geometry": "rect",
+      "fillColor": "#23272E",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "19",
+      "bbox": [
+        714,
+        186,
+        260,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Guernica",
+      "textPreview": "Guernica",
+      "resolvedFontSize": 29,
+      "resolvedTextStyle": {
+        "fontSize": 29,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Guernica"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Guernica",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Guernica",
+              "fontSize": 29,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/54zidony",
+      "id": "20",
+      "bbox": [
+        1106,
+        190,
+        70,
+        22
+      ],
+      "geometry": "rect",
+      "text": "1937",
+      "textPreview": "1937",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1937"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1937",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1937",
+              "fontSize": 15,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cj6tovah",
+      "id": "21",
+      "bbox": [
+        714,
+        490,
+        462,
+        90
+      ],
+      "geometry": "rect",
+      "text": "Painted after the bombing of a Spanish town during the Spanish Civil War, this work became a symbol of pain, fear, and anti-war protest.",
+      "textPreview": "Painted after the bombing of a Spanish town during the Spanish Civil War, this work became a symbol of pain, fear, and anti-war protest.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Painted after the bombing of a Spanish town during"
+          },
+          {
+            "index": 2,
+            "text": "the Spanish Civil War, this work became a symbol of"
+          },
+          {
+            "index": 3,
+            "text": "pain, fear, and anti-war protest."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Painted after the bombing of a Spanish town during the Spanish Civil War, this work became a symbol of pain, fear, and anti-war protest.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Painted after the bombing of a Spanish town during the Spanish Civil War, this work became a symbol of pain, fear, and anti-war protest.",
+              "fontSize": 19,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nyd0z610",
+      "id": "22",
+      "bbox": [
+        64,
+        684,
+        780,
+        20
+      ],
+      "geometry": "rect",
+      "text": "04  Descriptions based on Britannica",
+      "textPreview": "04  Descriptions based on Britannica",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "04  Descriptions based on Britannica"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "04  Descriptions based on Britannica",
+          "runs": [
+            {
+              "index": 1,
+              "text": "04  Descriptions based on Britannica",
+              "fontSize": 10,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

@@ -1,0 +1,20 @@
+slide 1: cover with large title, hook, and abstract cubist face composition
+slide 2: horizontal timeline with color-shifting era blocks and key dates
+slide 3: explainer slide with big question headline and shape-based breakdown of Cubism ideas
+slide 4: two-panel comparison slide for Les Demoiselles d'Avignon and Guernica with mood contrast
+slide 5: closing slide with modern analogy, takeaway quote, and speaking prompts
+slide 6: reflective works slide listing representative art from major periods
+slide 7: appendix full image of The Old Guitarist
+slide 8: appendix full image of Family of Saltimbanques
+slide 9: appendix full image of Les Demoiselles d'Avignon
+slide 10: appendix full image of Three Musicians
+slide 11: appendix full image of Guernica
+
+layout families:
+- editorial cover
+- horizontal timeline
+- statement plus explainer grid
+- side-by-side comparison
+- pull-quote closing
+- reflective gallery list
+- full-bleed appendix gallery

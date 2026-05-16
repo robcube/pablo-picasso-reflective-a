@@ -1,0 +1,1634 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/wbns82",
+    "id": "wbns82",
+    "slide": 6,
+    "layoutId": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Avenir Next",
+      "Georgia"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#F6EDDC",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "2",
+      "bbox": [
+        64,
+        52,
+        760,
+        60
+      ],
+      "geometry": "rect",
+      "text": "Reflective Look: What did each period actually produce?",
+      "textPreview": "Reflective Look: What did each period actually produce?",
+      "resolvedFontSize": 29,
+      "resolvedTextStyle": {
+        "fontSize": 29,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Reflective Look: What did each period actually"
+          },
+          {
+            "index": 2,
+            "text": "produce?"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Reflective Look: What did each period actually produce?",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Reflective Look: What did each period actually produce?",
+              "fontSize": 29,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "3",
+      "bbox": [
+        64,
+        116,
+        780,
+        24
+      ],
+      "geometry": "rect",
+      "text": "After hearing the story, these are useful examples to notice how much his style changed.",
+      "textPreview": "After hearing the story, these are useful examples to notice how much his style changed.",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "After hearing the story, these are useful examples to notice how much his style changed."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "After hearing the story, these are useful examples to notice how much his style changed.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "After hearing the story, these are useful examples to notice how much his style changed.",
+              "fontSize": 16,
+              "typeface": "Avenir Next",
+              "color": "#5E6572"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "4",
+      "bbox": [
+        64,
+        164,
+        350,
+        210
+      ],
+      "geometry": "rect",
+      "fillColor": "#DCEBEE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/3m94fu18",
+      "id": "5",
+      "bbox": [
+        64,
+        164,
+        350,
+        94
+      ],
+      "alt": "Blue Period example painting",
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "8e70d10a-63f0-4f3b-91c1-1743d5635716",
+        "contentType": "image/jpeg",
+        "byteLength": 47048
+      }
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "6",
+      "bbox": [
+        64,
+        258,
+        350,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#DCEBEE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "7",
+      "bbox": [
+        80,
+        270,
+        318,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Blue Period",
+      "textPreview": "Blue Period",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Blue Period"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Blue Period",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Blue Period",
+              "fontSize": 20,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "8",
+      "bbox": [
+        80,
+        296,
+        318,
+        18
+      ],
+      "geometry": "rect",
+      "text": "1901-1904",
+      "textPreview": "1901-1904",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1901-1904"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1901-1904",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1901-1904",
+              "fontSize": 11,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "9",
+      "bbox": [
+        80,
+        318,
+        318,
+        44
+      ],
+      "geometry": "rect",
+      "text": "The Old Guitarist\nLa Vie\nThe Blue Room",
+      "textPreview": "The Old Guitarist | La Vie | The Blue Room",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The Old Guitarist"
+          },
+          {
+            "index": 2,
+            "text": "La Vie"
+          },
+          {
+            "index": 3,
+            "text": "The Blue Room"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The Old Guitarist",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The Old Guitarist",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "La Vie",
+          "runs": [
+            {
+              "index": 1,
+              "text": "La Vie",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "The Blue Room",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The Blue Room",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/83itgfml",
+      "id": "10",
+      "bbox": [
+        446,
+        164,
+        350,
+        210
+      ],
+      "geometry": "rect",
+      "fillColor": "#F4C7B8",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/2t83itgf",
+      "id": "11",
+      "bbox": [
+        446,
+        164,
+        350,
+        94
+      ],
+      "alt": "Rose Period example painting",
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "bf1cc6fc-006d-4c2e-819d-0cf7c4a01bcc",
+        "contentType": "image/jpeg",
+        "byteLength": 16341739
+      }
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qxs72x4n",
+      "id": "12",
+      "bbox": [
+        446,
+        258,
+        350,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#F4C7B8",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fil0rqd4",
+      "id": "13",
+      "bbox": [
+        462,
+        270,
+        318,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Rose Period",
+      "textPreview": "Rose Period",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Rose Period"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Rose Period",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Rose Period",
+              "fontSize": 20,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4fu18jqh",
+      "id": "14",
+      "bbox": [
+        462,
+        296,
+        318,
+        18
+      ],
+      "geometry": "rect",
+      "text": "1904-1906",
+      "textPreview": "1904-1906",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1904-1906"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1904-1906",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1904-1906",
+              "fontSize": 11,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x0nuxc3y",
+      "id": "15",
+      "bbox": [
+        462,
+        318,
+        318,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Family of Saltimbanques\nGirl with a Goat\nBoy with a Pipe",
+      "textPreview": "Family of Saltimbanques | Girl with a Goat | Boy with a Pipe",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Family of Saltimbanques"
+          },
+          {
+            "index": 2,
+            "text": "Girl with a Goat"
+          },
+          {
+            "index": 3,
+            "text": "Boy with a Pipe"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Family of Saltimbanques",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Family of Saltimbanques",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Girl with a Goat",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Girl with a Goat",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Boy with a Pipe",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Boy with a Pipe",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m94fu18j",
+      "id": "16",
+      "bbox": [
+        828,
+        164,
+        388,
+        210
+      ],
+      "geometry": "rect",
+      "fillColor": "#E9D6A7",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/kb6xkf6d",
+      "id": "17",
+      "bbox": [
+        828,
+        164,
+        388,
+        94
+      ],
+      "alt": "Early Cubism example painting",
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "58044ac3-4cb7-460f-b22a-c9134e61208a",
+        "contentType": "image/jpeg",
+        "byteLength": 2905099
+      }
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4r65wjud",
+      "id": "18",
+      "bbox": [
+        828,
+        258,
+        388,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#E9D6A7",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xc3ylc7u",
+      "id": "19",
+      "bbox": [
+        844,
+        270,
+        356,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Early Cubism",
+      "textPreview": "Early Cubism",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Early Cubism"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Early Cubism",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Early Cubism",
+              "fontSize": 20,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "20",
+      "bbox": [
+        844,
+        296,
+        356,
+        18
+      ],
+      "geometry": "rect",
+      "text": "1907-1909",
+      "textPreview": "1907-1909",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1907-1909"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1907-1909",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1907-1909",
+              "fontSize": 11,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "21",
+      "bbox": [
+        844,
+        318,
+        356,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Les Demoiselles d'Avignon\nThree Women\nBread and Fruit Dish on a Table",
+      "textPreview": "Les Demoiselles d'Avignon | Three Women | Bread and Fruit Dish on a Table",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Les Demoiselles d'Avignon"
+          },
+          {
+            "index": 2,
+            "text": "Three Women"
+          },
+          {
+            "index": 3,
+            "text": "Bread and Fruit Dish on a Table"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Les Demoiselles d'Avignon",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Les Demoiselles d'Avignon",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Three Women",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Three Women",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Bread and Fruit Dish on a Table",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Bread and Fruit Dish on a Table",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "22",
+      "bbox": [
+        64,
+        406,
+        350,
+        210
+      ],
+      "geometry": "rect",
+      "fillColor": "#D9E7E1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qd4vmtwr",
+      "id": "23",
+      "bbox": [
+        80,
+        422,
+        318,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Analytic / Synthetic Cubism",
+      "textPreview": "Analytic / Synthetic Cubism",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Analytic / Synthetic Cubism"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Analytic / Synthetic Cubism",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Analytic / Synthetic Cubism",
+              "fontSize": 20,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "24",
+      "bbox": [
+        80,
+        448,
+        318,
+        18
+      ],
+      "geometry": "rect",
+      "text": "1909-1919",
+      "textPreview": "1909-1919",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1909-1919"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1909-1919",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1909-1919",
+              "fontSize": 11,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8v6psfil",
+      "id": "25",
+      "bbox": [
+        80,
+        478,
+        318,
+        122
+      ],
+      "geometry": "rect",
+      "text": "Girl with a Mandolin\nMa Jolie\nStill Life with Chair Caning",
+      "textPreview": "Girl with a Mandolin | Ma Jolie | Still Life with Chair Caning",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Girl with a Mandolin"
+          },
+          {
+            "index": 2,
+            "text": "Ma Jolie"
+          },
+          {
+            "index": 3,
+            "text": "Still Life with Chair Caning"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Girl with a Mandolin",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Girl with a Mandolin",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Ma Jolie",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Ma Jolie",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Still Life with Chair Caning",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Still Life with Chair Caning",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "26",
+      "bbox": [
+        446,
+        406,
+        350,
+        210
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6DCE6",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/1gvy90je",
+      "id": "27",
+      "bbox": [
+        446,
+        406,
+        350,
+        94
+      ],
+      "alt": "Neoclassical / Surrealist turns example painting",
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "d611daf9-0c2e-46f6-831d-167a84cacabd",
+        "contentType": "image/jpeg",
+        "byteLength": 682439
+      }
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "28",
+      "bbox": [
+        446,
+        500,
+        350,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6DCE6",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z25kb6x",
+      "id": "29",
+      "bbox": [
+        462,
+        512,
+        318,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Neoclassical / Surrealist turns",
+      "textPreview": "Neoclassical / Surrealist turns",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Neoclassical / Surrealist turns"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Neoclassical / Surrealist turns",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Neoclassical / Surrealist turns",
+              "fontSize": 20,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "30",
+      "bbox": [
+        462,
+        538,
+        318,
+        18
+      ],
+      "geometry": "rect",
+      "text": "1920s-1930s",
+      "textPreview": "1920s-1930s",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1920s-1930s"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1920s-1930s",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1920s-1930s",
+              "fontSize": 11,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "31",
+      "bbox": [
+        462,
+        560,
+        318,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Three Musicians\nThe Pipes of Pan\nGirl before a Mirror",
+      "textPreview": "Three Musicians | The Pipes of Pan | Girl before a Mirror",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Three Musicians"
+          },
+          {
+            "index": 2,
+            "text": "The Pipes of Pan"
+          },
+          {
+            "index": 3,
+            "text": "Girl before a Mirror"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Three Musicians",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Three Musicians",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "The Pipes of Pan",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The Pipes of Pan",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Girl before a Mirror",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Girl before a Mirror",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "32",
+      "bbox": [
+        828,
+        406,
+        388,
+        210
+      ],
+      "geometry": "rect",
+      "fillColor": "#D9D9D9",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/yhgn29gr",
+      "id": "33",
+      "bbox": [
+        828,
+        406,
+        388,
+        94
+      ],
+      "alt": "War and later years example painting",
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "851626aa-c83c-4dd7-9867-48cce21c97e2",
+        "contentType": "image/jpeg",
+        "byteLength": 4499156
+      }
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2p8nqxs7",
+      "id": "34",
+      "bbox": [
+        828,
+        500,
+        388,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#D9D9D9",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5gbq1o",
+      "id": "35",
+      "bbox": [
+        844,
+        512,
+        356,
+        24
+      ],
+      "geometry": "rect",
+      "text": "War and later years",
+      "textPreview": "War and later years",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "War and later years"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "War and later years",
+          "runs": [
+            {
+              "index": 1,
+              "text": "War and later years",
+              "fontSize": 20,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "36",
+      "bbox": [
+        844,
+        538,
+        356,
+        18
+      ],
+      "geometry": "rect",
+      "text": "1937 onward",
+      "textPreview": "1937 onward",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1937 onward"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1937 onward",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1937 onward",
+              "fontSize": 11,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "37",
+      "bbox": [
+        844,
+        560,
+        356,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Guernica\nWeeping Woman\nThe Charnel House",
+      "textPreview": "Guernica | Weeping Woman | The Charnel House",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Guernica"
+          },
+          {
+            "index": 2,
+            "text": "Weeping Woman"
+          },
+          {
+            "index": 3,
+            "text": "The Charnel House"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Guernica",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Guernica",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Weeping Woman",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Weeping Woman",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "The Charnel House",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The Charnel House",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2t83itgf",
+      "id": "38",
+      "bbox": [
+        64,
+        684,
+        780,
+        20
+      ],
+      "geometry": "rect",
+      "text": "06  Representative works named for reflection and follow-up discussion",
+      "textPreview": "06  Representative works named for reflection and follow-up discussion",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "06  Representative works named for reflection and follow-up discussion"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "06  Representative works named for reflection and follow-up discussion",
+          "runs": [
+            {
+              "index": 1,
+              "text": "06  Representative works named for reflection and follow-up discussion",
+              "fontSize": 10,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

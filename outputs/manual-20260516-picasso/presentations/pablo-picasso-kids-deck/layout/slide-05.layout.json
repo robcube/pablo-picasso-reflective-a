@@ -1,0 +1,678 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/83s1xz",
+    "id": "83s1xz",
+    "slide": 5,
+    "layoutId": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Avenir Next",
+      "Georgia"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zed8v6ps",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oza1gvy9",
+      "id": "2",
+      "bbox": [
+        64,
+        46,
+        920,
+        112
+      ],
+      "geometry": "rect",
+      "text": "If Picasso lived now, he probably still would not play it safe.",
+      "textPreview": "If Picasso lived now, he probably still would not play it safe.",
+      "resolvedFontSize": 44,
+      "resolvedTextStyle": {
+        "fontSize": 44,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "If Picasso lived now, he probably still"
+          },
+          {
+            "index": 2,
+            "text": "would not play it safe."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "If Picasso lived now, he probably still would not play it safe.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "If Picasso lived now, he probably still would not play it safe.",
+              "fontSize": 44,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "3",
+      "bbox": [
+        64,
+        168,
+        500,
+        36
+      ],
+      "geometry": "rect",
+      "text": "That is why he still matters.",
+      "textPreview": "That is why he still matters.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "That is why he still matters."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "That is why he still matters.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "That is why he still matters.",
+              "fontSize": 24,
+              "typeface": "Avenir Next",
+              "color": "#C7D6E5"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/65wjudg7",
+      "id": "4",
+      "bbox": [
+        64,
+        232,
+        510,
+        320
+      ],
+      "geometry": "rect",
+      "fillColor": "#29445E",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zqtcj6to",
+      "id": "5",
+      "bbox": [
+        94,
+        260,
+        220,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Main takeaway",
+      "textPreview": "Main takeaway",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Main takeaway"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Main takeaway",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Main takeaway",
+              "fontSize": 15,
+              "typeface": "Avenir Next",
+              "color": "#D6E3F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/obm58z25",
+      "id": "6",
+      "bbox": [
+        94,
+        300,
+        438,
+        170
+      ],
+      "geometry": "rect",
+      "text": "\"Picasso proved that breaking the rules can be exactly how history gets made.\"",
+      "textPreview": "\"Picasso proved that breaking the rules can be exactly how history gets made.\"",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "\"Picasso proved that"
+          },
+          {
+            "index": 2,
+            "text": "breaking the rules can"
+          },
+          {
+            "index": 3,
+            "text": "be exactly how history"
+          },
+          {
+            "index": 4,
+            "text": "gets made.\""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "\"Picasso proved that breaking the rules can be exactly how history gets made.\"",
+          "runs": [
+            {
+              "index": 1,
+              "text": "\"Picasso proved that breaking the rules can be exactly how history gets made.\"",
+              "fontSize": 36,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hwfyxobm",
+      "id": "7",
+      "bbox": [
+        642,
+        238,
+        360,
+        30
+      ],
+      "geometry": "rect",
+      "text": "Good lines to say out loud:",
+      "textPreview": "Good lines to say out loud:",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Good lines to say out loud:"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Good lines to say out loud:",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Good lines to say out loud:",
+              "fontSize": 22,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "8",
+      "bbox": [
+        652,
+        290,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#E76F51",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "9",
+      "bbox": [
+        682,
+        278,
+        510,
+        72
+      ],
+      "geometry": "rect",
+      "text": "If his art looks weird, that is kind of the point.",
+      "textPreview": "If his art looks weird, that is kind of the point.",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "fontSize": 26,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "If his art looks weird, that is kind of the"
+          },
+          {
+            "index": 2,
+            "text": "point."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "If his art looks weird, that is kind of the point.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "If his art looks weird, that is kind of the point.",
+              "fontSize": 26,
+              "typeface": "Avenir Next",
+              "color": "#E9F1F7"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7y1kre1w",
+      "id": "10",
+      "bbox": [
+        652,
+        386,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#E9B44C",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8v6psf",
+      "id": "11",
+      "bbox": [
+        682,
+        374,
+        510,
+        72
+      ],
+      "geometry": "rect",
+      "text": "He did not want art to copy life. He wanted art to make people think.",
+      "textPreview": "He did not want art to copy life. He wanted art to make people think.",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "fontSize": 26,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "He did not want art to copy life. He wanted"
+          },
+          {
+            "index": 2,
+            "text": "art to make people think."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "He did not want art to copy life. He wanted art to make people think.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "He did not want art to copy life. He wanted art to make people think.",
+              "fontSize": 26,
+              "typeface": "Avenir Next",
+              "color": "#E9F1F7"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p4r65wju",
+      "id": "12",
+      "bbox": [
+        652,
+        482,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#2A9D8F",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wjudg7ad",
+      "id": "13",
+      "bbox": [
+        682,
+        470,
+        510,
+        72
+      ],
+      "geometry": "rect",
+      "text": "Whether you love his style or not, he changed the game.",
+      "textPreview": "Whether you love his style or not, he changed the game.",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "fontSize": 26,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Whether you love his style or not, he"
+          },
+          {
+            "index": 2,
+            "text": "changed the game."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Whether you love his style or not, he changed the game.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Whether you love his style or not, he changed the game.",
+              "fontSize": 26,
+              "typeface": "Avenir Next",
+              "color": "#E9F1F7"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7qpg3ex0",
+      "id": "14",
+      "bbox": [
+        64,
+        596,
+        1100,
+        54
+      ],
+      "geometry": "rect",
+      "text": "End on this idea: Picasso did not just paint pictures. He changed what people believed art could be.",
+      "textPreview": "End on this idea: Picasso did not just paint pictures. He changed what people believed art could be.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "End on this idea: Picasso did not just paint pictures. He changed what people believed art could be."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "End on this idea: Picasso did not just paint pictures. He changed what people believed art could be.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "End on this idea: Picasso did not just paint pictures. He changed what people believed art could be.",
+              "fontSize": 24,
+              "typeface": "Avenir Next",
+              "color": "#D6E3F0"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5sneloj",
+      "id": "15",
+      "bbox": [
+        64,
+        684,
+        780,
+        20
+      ],
+      "geometry": "rect",
+      "text": "05  Closing slide for spoken delivery",
+      "textPreview": "05  Closing slide for spoken delivery",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "05  Closing slide for spoken delivery"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05  Closing slide for spoken delivery",
+          "runs": [
+            {
+              "index": 1,
+              "text": "05  Closing slide for spoken delivery",
+              "fontSize": 10,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

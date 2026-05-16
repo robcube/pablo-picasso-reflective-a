@@ -1,0 +1,1448 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/o0utse",
+    "id": "o0utse",
+    "slide": 2,
+    "layoutId": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Avenir Next",
+      "Georgia"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "486ca50c-bc25-4caa-a0e0-750db10dbfc1",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "85049af7-9d52-482d-8eb7-c1367d400d51",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFF9F0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6tovaho",
+      "id": "2",
+      "bbox": [
+        64,
+        48,
+        660,
+        62
+      ],
+      "geometry": "rect",
+      "text": "Picasso's story moved fast.",
+      "textPreview": "Picasso's story moved fast.",
+      "resolvedFontSize": 38,
+      "resolvedTextStyle": {
+        "fontSize": 38,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Picasso's story moved fast."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Picasso's story moved fast.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Picasso's story moved fast.",
+              "fontSize": 38,
+              "typeface": "Georgia",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ulwval87",
+      "id": "3",
+      "bbox": [
+        64,
+        118,
+        640,
+        32
+      ],
+      "geometry": "rect",
+      "text": "He kept changing styles instead of staying comfortable.",
+      "textPreview": "He kept changing styles instead of staying comfortable.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "He kept changing styles instead of staying comfortable."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "He kept changing styles instead of staying comfortable.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "He kept changing styles instead of staying comfortable.",
+              "fontSize": 21,
+              "typeface": "Avenir Next",
+              "color": "#5E6572"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "4",
+      "bbox": [
+        84,
+        334,
+        1110,
+        4
+      ],
+      "geometry": "rect",
+      "fillColor": "#C9D3DE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "5",
+      "bbox": [
+        120,
+        317,
+        38,
+        38
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ji5snelo",
+      "id": "6",
+      "bbox": [
+        360,
+        317,
+        38,
+        38
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "7",
+      "bbox": [
+        610,
+        317,
+        38,
+        38
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1w7mp0bi",
+      "id": "8",
+      "bbox": [
+        870,
+        317,
+        38,
+        38
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8bat47y1",
+      "id": "9",
+      "bbox": [
+        1110,
+        317,
+        38,
+        38
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "10",
+      "bbox": [
+        72,
+        174,
+        190,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#19324A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "11",
+      "bbox": [
+        86,
+        184,
+        162,
+        22
+      ],
+      "geometry": "rect",
+      "text": "1881",
+      "textPreview": "1881",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1881"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1881",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1881",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/czed8v6p",
+      "id": "12",
+      "bbox": [
+        86,
+        208,
+        162,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Born in Spain",
+      "textPreview": "Born in Spain",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Born in"
+          },
+          {
+            "index": 2,
+            "text": "Spain"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Born in Spain",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Born in Spain",
+              "fontSize": 23,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5kb6xkf6",
+      "id": "13",
+      "bbox": [
+        86,
+        240,
+        162,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Malaga. Art talent showed up early.",
+      "textPreview": "Malaga. Art talent showed up early.",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Malaga. Art talent showed up"
+          },
+          {
+            "index": 2,
+            "text": "early."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Malaga. Art talent showed up early.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Malaga. Art talent showed up early.",
+              "fontSize": 12,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u54zidon",
+      "id": "14",
+      "bbox": [
+        302,
+        174,
+        190,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#3E6BA7",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "15",
+      "bbox": [
+        316,
+        184,
+        162,
+        22
+      ],
+      "geometry": "rect",
+      "text": "1901",
+      "textPreview": "1901",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1901"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1901",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1901",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cbulwval",
+      "id": "16",
+      "bbox": [
+        316,
+        208,
+        162,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Blue Period",
+      "textPreview": "Blue Period",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Blue Period"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Blue Period",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Blue Period",
+              "fontSize": 23,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5sneloj2",
+      "id": "17",
+      "bbox": [
+        316,
+        240,
+        162,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Sadder subjects. Heavy blue tones.",
+      "textPreview": "Sadder subjects. Heavy blue tones.",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sadder subjects. Heavy blue"
+          },
+          {
+            "index": 2,
+            "text": "tones."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sadder subjects. Heavy blue tones.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sadder subjects. Heavy blue tones.",
+              "fontSize": 12,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "18",
+      "bbox": [
+        542,
+        174,
+        210,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#C97961",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "19",
+      "bbox": [
+        556,
+        184,
+        182,
+        22
+      ],
+      "geometry": "rect",
+      "text": "1904",
+      "textPreview": "1904",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1904"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1904",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1904",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "20",
+      "bbox": [
+        556,
+        208,
+        182,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Rose Period",
+      "textPreview": "Rose Period",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Rose Period"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Rose Period",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Rose Period",
+              "fontSize": 23,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "21",
+      "bbox": [
+        556,
+        240,
+        182,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Warmer colors. Circus energy.",
+      "textPreview": "Warmer colors. Circus energy.",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Warmer colors. Circus energy."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Warmer colors. Circus energy.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Warmer colors. Circus energy.",
+              "fontSize": 12,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "22",
+      "bbox": [
+        812,
+        174,
+        190,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#2A9D8F",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "23",
+      "bbox": [
+        826,
+        184,
+        162,
+        22
+      ],
+      "geometry": "rect",
+      "text": "1907",
+      "textPreview": "1907",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1907"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1907",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1907",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "24",
+      "bbox": [
+        826,
+        208,
+        162,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Cubism",
+      "textPreview": "Cubism",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Cubism"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Cubism",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Cubism",
+              "fontSize": 23,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "25",
+      "bbox": [
+        826,
+        240,
+        162,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Faces and objects broken into angles.",
+      "textPreview": "Faces and objects broken into angles.",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Faces and objects broken"
+          },
+          {
+            "index": 2,
+            "text": "into angles."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Faces and objects broken into angles.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Faces and objects broken into angles.",
+              "fontSize": 12,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "26",
+      "bbox": [
+        1042,
+        174,
+        170,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#384A5F",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z25kb6x",
+      "id": "27",
+      "bbox": [
+        1056,
+        184,
+        142,
+        22
+      ],
+      "geometry": "rect",
+      "text": "1937",
+      "textPreview": "1937",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1937"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1937",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1937",
+              "fontSize": 14,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "28",
+      "bbox": [
+        1056,
+        208,
+        142,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Guernica",
+      "textPreview": "Guernica",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Guernica"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Guernica",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Guernica",
+              "fontSize": 23,
+              "typeface": "Georgia",
+              "color": "#FFF9F0",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "29",
+      "bbox": [
+        1056,
+        240,
+        142,
+        34
+      ],
+      "geometry": "rect",
+      "text": "A powerful anti-war painting.",
+      "textPreview": "A powerful anti-war painting.",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A powerful anti-war"
+          },
+          {
+            "index": 2,
+            "text": "painting."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A powerful anti-war painting.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "A powerful anti-war painting.",
+              "fontSize": 12,
+              "typeface": "Avenir Next",
+              "color": "#FFF9F0"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzupwb2h",
+      "id": "30",
+      "bbox": [
+        1064,
+        390,
+        110,
+        26
+      ],
+      "geometry": "rect",
+      "text": "1973",
+      "textPreview": "1973",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1973"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1973",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1973",
+              "fontSize": 15,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9knih4by",
+      "id": "31",
+      "bbox": [
+        968,
+        420,
+        280,
+        70
+      ],
+      "geometry": "rect",
+      "text": "Dies in France\nbut leaves a giant mark on modern art.",
+      "textPreview": "Dies in France | but leaves a giant mark on modern art.",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Dies in France"
+          },
+          {
+            "index": 2,
+            "text": "but leaves a giant mark on"
+          },
+          {
+            "index": 3,
+            "text": "modern art."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Dies in France",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Dies in France",
+              "fontSize": 20,
+              "typeface": "Avenir Next",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "but leaves a giant mark on modern art.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "but leaves a giant mark on modern art.",
+              "fontSize": 20,
+              "typeface": "Avenir Next",
+              "color": "#13233A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2t83itgf",
+      "id": "32",
+      "bbox": [
+        64,
+        552,
+        720,
+        62
+      ],
+      "geometry": "rect",
+      "text": "Best way to think about him: he did not have one style. He kept reinventing the game.",
+      "textPreview": "Best way to think about him: he did not have one style. He kept reinventing the game.",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Avenir Next",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Best way to think about him: he did not have one style. He kept"
+          },
+          {
+            "index": 2,
+            "text": "reinventing the game."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Best way to think about him: he did not have one style. He kept reinventing the game.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Best way to think about him: he did not have one style. He kept reinventing the game.",
+              "fontSize": 23,
+              "typeface": "Avenir Next",
+              "color": "#13233A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/re1w7mp0",
+      "id": "33",
+      "bbox": [
+        830,
+        538,
+        346,
+        92
+      ],
+      "geometry": "rect",
+      "fillColor": "#F6EDDC",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kb6xkf6d",
+      "id": "34",
+      "bbox": [
+        846,
+        548,
+        316,
+        70
+      ],
+      "geometry": "rect",
+      "text": "\"He changed genres like a musician who got bored being predictable.\"",
+      "textPreview": "\"He changed genres like a musician who got bored being predictable.\"",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "Georgia",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "\"He changed genres like a"
+          },
+          {
+            "index": 2,
+            "text": "musician who got bored"
+          },
+          {
+            "index": 3,
+            "text": "being predictable.\""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "\"He changed genres like a musician who got bored being predictable.\"",
+          "runs": [
+            {
+              "index": 1,
+              "text": "\"He changed genres like a musician who got bored being predictable.\"",
+              "fontSize": 21,
+              "typeface": "Georgia",
+              "color": "#19324A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9w3m94fu",
+      "id": "35",
+      "bbox": [
+        64,
+        684,
+        780,
+        20
+      ],
+      "geometry": "rect",
+      "text": "02  Key dates based on Britannica and Britannica Kids",
+      "textPreview": "02  Key dates based on Britannica and Britannica Kids",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Avenir Next",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "02  Key dates based on Britannica and Britannica Kids"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "02  Key dates based on Britannica and Britannica Kids",
+          "runs": [
+            {
+              "index": 1,
+              "text": "02  Key dates based on Britannica and Britannica Kids",
+              "fontSize": 10,
+              "typeface": "Avenir Next",
+              "color": "#5E6572",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
